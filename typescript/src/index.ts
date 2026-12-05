@@ -96,7 +96,7 @@ function envKey(): string | undefined {
 
 /**
  * Client for the CryptoETF public API: daily net flows of US spot crypto ETFs
- * for 16 assets, fund by fund, plus fund AUM, the CEFI sentiment index and coin prices.
+ * for 17 assets, fund by fund, plus fund AUM, the CEFI sentiment index and coin prices.
  * Paid plans add holdings, cost basis, staking, issuer revenue, BTC vs miners, fund snapshots,
  * ETF prices, SEC filings and 13F holders. Also stablecoins and tokenized real-world assets (RWA).
  *
@@ -142,7 +142,7 @@ export class CryptoETF {
       this.get(`/flows/${encodeURIComponent(asset)}/funds`),
   };
 
-  /** Fund directory with assets under management; all 16 assets unless `asset` is given. */
+  /** Fund directory with assets under management; all 17 assets unless `asset` is given. */
   funds(asset?: AssetCode | (string & {})): Promise<Funds> {
     return this.get("/funds", asset ? { asset } : undefined);
   }
@@ -165,7 +165,7 @@ export class CryptoETF {
     return this.get("/tickers");
   }
 
-  /** Spot prices of the 16 coins. */
+  /** Spot prices of the 17 coins. */
   prices(): Promise<Prices> {
     return this.get("/prices");
   }

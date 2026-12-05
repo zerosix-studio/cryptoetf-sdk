@@ -8,7 +8,7 @@
 export type AssetCode =
   | "btc" | "eth" | "sol" | "xrp" | "hyp"
   | "doge" | "link" | "avax" | "hbar" | "ltc"
-  | "bnb" | "dot" | "sui" | "near" | "trx" | "zec";
+  | "bnb" | "dot" | "sui" | "near" | "trx" | "zec" | "inj";
 
 export interface FlowsSummaryItem {
   /** Uppercase ticker of the coin, e.g. `BTC`. */

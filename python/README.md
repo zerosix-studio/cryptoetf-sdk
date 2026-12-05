@@ -6,8 +6,8 @@ The official client for the [CryptoETF API](https://docs.cryptoetf.today): daily
 flows of every US-listed spot crypto ETF, fund by fund, plus fund AUM, the Wall
 Street Money Index (WSMI) and the CEFI ETF flow index, and coin prices. Data by [cryptoetf.today](https://cryptoetf.today).
 
-Sixteen assets: **BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB,
-DOT, SUI, NEAR, TRX, ZEC**. Zero dependencies (standard library only), typed,
+Seventeen assets: **BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB,
+DOT, SUI, NEAR, TRX, ZEC, INJ**. Zero dependencies (standard library only), typed,
 Python 3.9+.
 
 ## Install
@@ -58,7 +58,7 @@ df = pd.DataFrame(etf.flows.asset("eth")["days"])
 | `wsmi()` | `GET /v1/index/wsmi` | Wall Street Money Index (0–100): ETFs 50%, stablecoins 30%, tokenized assets 20%, with channel parts and history |
 | `cefi()` | `GET /v1/index/cefi` | CEFI — Crypto ETF Flow Index, the ETF channel of WSMI (0–100), and its history |
 | `tickers()` | `GET /v1/tickers` | Tracked assets |
-| `prices()` | `GET /v1/prices` | Spot prices of the 16 coins |
+| `prices()` | `GET /v1/prices` | Spot prices of the 17 coins |
 | `weekly()` | `GET /v1/analytics/weekly` | Seven-day totals per asset |
 
 ### Paid datasets

@@ -1,8 +1,8 @@
 # CryptoETF SDKs
 
 Official clients for the [CryptoETF API](https://docs.cryptoetf.today): daily net
-flows of every US-listed spot crypto ETF for 16 assets (BTC, ETH, SOL, XRP, HYPE,
-DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX, ZEC), fund by fund, plus
+flows of every US-listed spot crypto ETF for 17 assets (BTC, ETH, SOL, XRP, HYPE,
+DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX, ZEC, INJ), fund by fund, plus
 fund AUM, the Wall Street Money Index (WSMI) and the CEFI ETF flow index, and coin prices. Also stablecoins and
 tokenized real-world assets (RWA).
 

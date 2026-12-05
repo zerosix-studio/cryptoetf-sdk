@@ -313,7 +313,7 @@ class _Rwa:
 
 
 class CryptoETF:
-    """Daily net flows of US spot crypto ETFs for 16 assets, fund by fund, plus
+    """Daily net flows of US spot crypto ETFs for 17 assets, fund by fund, plus
     fund AUM, the CEFI sentiment index and coin prices.
 
     >>> etf = CryptoETF(api_key="...")
@@ -355,7 +355,7 @@ class CryptoETF:
         self.rwa = _Rwa(self)
 
     def funds(self, asset: Optional[str] = None) -> Funds:
-        """Fund directory with assets under management; all 16 assets unless ``asset`` is given."""
+        """Fund directory with assets under management; all 17 assets unless ``asset`` is given."""
         return cast(Funds, self._get("/funds", {"asset": asset} if asset else None))
 
     def wsmi(self) -> WsmiIndex:
@@ -372,7 +372,7 @@ class CryptoETF:
         return cast(List[Ticker], self._get("/tickers"))
 
     def prices(self) -> Prices:
-        """Spot prices of the 16 coins."""
+        """Spot prices of the 17 coins."""
         return cast(Prices, self._get("/prices"))
 
     def weekly(self) -> WeeklyAnalytics:
